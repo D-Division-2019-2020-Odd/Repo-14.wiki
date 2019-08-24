@@ -8,9 +8,9 @@ Additionally the children must also be able to interact with the bots and contro
 |SRN no.|name|
 |--|--|
 |01fe19bme126|vishalram patil|
-||pavan pujar|
-||basavaraj tograi|
-||karthik hagaragi|
+|01fe19bme104|pavan pujar|
+|01fe19bme123|basavaraj tograi|
+|01fe19bme106|karthik hagaragi|
 
 <br>
 
