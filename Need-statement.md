@@ -4,7 +4,15 @@ A school is interested to showcase in its biology lab about how different animal
 Additionally the children must also be able to interact with the bots and control their movements. due to space constraints in the lab, the bot must be as small as possible
 <br>
 ### Designers
-1. Vishalram Patil
-2. Pavan Pujar
-3. Basavaraj Togari
-4. Karthik Hagaragi
+
+|SRN no.|name|
+|--|--|
+|01fe19bme126|vishalram patil|
+||pavan pujar|
+||basavaraj tograi|
+||karthik hagaragi|
+
+<br>
+
+### Mentor
+Prof. Raghuraj Adi
