@@ -23,4 +23,4 @@
 
 # Motor sizing and battery sizing<br>
 
-[https://github.com/D-Division-2019-2020-Odd/Repo-14/files/3943734/14-D.virtual.implementation.pdf](Battery and motor sizing)
+[https://github.com/D-Division-2019-2020-Odd/Repo-14/files/3943734/14-D.virtual.implementation.pdf](battery and motor sizing)
