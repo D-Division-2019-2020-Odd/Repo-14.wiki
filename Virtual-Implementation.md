@@ -15,3 +15,4 @@
 
 # Circuit Diagram
 
+![c](https://user-images.githubusercontent.com/54427418/70496747-b78ee280-1b36-11ea-8b94-21e182f75642.PNG)
