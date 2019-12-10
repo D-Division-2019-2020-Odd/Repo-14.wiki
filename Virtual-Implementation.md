@@ -23,3 +23,5 @@
 
 # Motor sizing and battery sizing<br>
 
+![](https://user-images.githubusercontent.com/54427418/70512967-b40b5380-1b56-11ea-9834-e49f6288dd59.PNG)
+
