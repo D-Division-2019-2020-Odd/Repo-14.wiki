@@ -22,3 +22,4 @@
 ![f](https://user-images.githubusercontent.com/54427418/70497087-ef4a5a00-1b37-11ea-899d-506c6a0ddb63.jpeg)
 
 # Motor sizing and battery sizing<br>
+[https://github.com/D-Division-2019-2020-Odd/Repo-14/files/3943734/14-D.virtual.implementation.pdf](Battery and motor sizing)
