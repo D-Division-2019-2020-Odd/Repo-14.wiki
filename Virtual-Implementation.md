@@ -20,3 +20,5 @@
 
 # Flow Chart
 ![f](https://user-images.githubusercontent.com/54427418/70497087-ef4a5a00-1b37-11ea-899d-506c6a0ddb63.jpeg)
+
+# Motor sizing and battery sizing<br>
